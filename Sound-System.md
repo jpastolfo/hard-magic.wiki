@@ -1,0 +1,3 @@
+# Sound System
+
+This system is based on the Brackeys tutorial on Audio System. The sound system is simple and composed by two elements: the Sound class and the AudioManager. The Audio class contains all the attributes of each clip of audio in the game, such as its name, volume, pitch and if it loops after end. The AudioManager, well, manages all the audio clips. It basically contains a list of all Sounds in game. The AudioManager is an undestroyable Empty Game Object that must be present in all game scenes. To add a new audio you just need to add a new element to the AudioManager sounds list and give it the desired attributes and audio clip source.
